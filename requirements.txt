@@ -1,0 +1,33 @@
+# --- Core (existing) ---
+py-clob-client>=0.20.0
+anthropic>=0.40.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+aiohttp>=3.9.0
+schedule>=1.2.0
+colorlog>=6.8.0
+
+# --- AI model SDKs ---
+openai>=1.0.0
+google-generativeai>=0.7.0
+
+# --- Statistical / ML models ---
+# NOTE: xgboost, scipy, numpy, pandas ship C extensions.
+# If pip cannot find Python 3.14 wheels, ClassifierModel degrades
+# gracefully (model=None) — the rest of the bot is unaffected.
+scikit-learn>=1.4.0
+xgboost>=2.0.0
+scipy>=1.12.0
+numpy>=1.26.0
+pandas>=2.1.0
+
+# --- Web dashboard ---
+flask>=3.0.0
+
+# --- News feeds ---
+feedparser>=6.0.0
+
+# --- Telegram alerts ---
+# The bot uses direct Telegram Bot API HTTP calls (no extra SDK needed).
+# python-telegram-bot is optional but provides richer async support if desired:
+# python-telegram-bot>=20.0
